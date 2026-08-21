@@ -1,0 +1,9 @@
+beautifulsoup4
+scikit-learn
+numpy
+Pillow
+fastapi
+uvicorn
+requests
+# Optional — enables live screenshot capture in live_detector.py:
+# playwright  (install with: pip install playwright && playwright install chromium)

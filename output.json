@@ -1,0 +1,22 @@
+[
+  {
+    "target": "google_lookalike",
+    "brand_match": "google",
+    "html_similarity": 1.0,
+    "visual_similarity": 0.9795,
+    "url_risk": 0.3959,
+    "final_risk_score": 90.12,
+    "risk_level": "CRITICAL",
+    "analysis_status": "completed"
+  },
+  {
+    "target": "paypal_lookalike",
+    "brand_match": "paypal",
+    "html_similarity": 1.0,
+    "visual_similarity": 0.9828,
+    "url_risk": 0.3623,
+    "final_risk_score": 89.75,
+    "risk_level": "CRITICAL",
+    "analysis_status": "completed"
+  }
+]
